@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopwatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="stopwatch-card">
+      <h1>⏱️ Stopwatch</h1>
+      
+      <div class="display">
+        <div class="time-unit">
+          <span id="hours">00</span>
+          <span class="unit-label">HR</span>
+        </div>
+        <span class="colon">:</span>
+        <div class="time-unit">
+          <span id="minutes">00</span>
+          <span class="unit-label">MIN</span>
+        </div>
+        <span class="colon">:</span>
+        <div class="time-unit">
+          <span id="seconds">00</span>
+          <span class="unit-label">SEC</span>
+        </div>
+        <span class="colon">.</span>
+        <div class="time-unit milliseconds">
+          <span id="milliseconds">00</span>
+          <span class="unit-label">MS</span>
+        </div>
+      </div>
+      
+      <div class="controls">
+        <button id="startBtn" class="btn btn-start">Start</button>
+        <button id="stopBtn" class="btn btn-stop" disabled>Stop</button>
+        <button id="lapBtn" class="btn btn-lap" disabled>Lap</button>
+        <button id="resetBtn" class="btn btn-reset">Reset</button>
+      </div>
+      
+      <div class="laps-container" id="lapsContainer">
+        <h3>Lap Times</h3>
+        <div class="laps-list" id="lapsList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
